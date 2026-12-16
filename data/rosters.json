@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27T02:54:03.577964+00:00",
+  "updatedAt": "2026-12-16T09:13:00.724116+00:00",
   "source": "https://stats.cpbl.com.tw/players",
   "scope": "官網現有一、二軍名單；非單場登錄打線",
   "teams": [
@@ -4475,6 +4475,17 @@
           "isPitcher": true,
           "level": 2,
           "source": "https://stats.cpbl.com.tw/players/0000007846"
+        },
+        {
+          "id": "0000008105",
+          "name": "施博翔",
+          "officialName": "*施博翔",
+          "number": "148",
+          "height": 182,
+          "position": "投手",
+          "isPitcher": true,
+          "level": 2,
+          "source": "https://stats.cpbl.com.tw/players/0000008105"
         },
         {
           "id": "0000007848",
